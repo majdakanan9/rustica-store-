@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "format": "glb",
+  "units": "meters",
+  "models": [
+    {"id":"burger-fries","name":"Cheeseburger with fries","url":"models/burger-fries.glb","arEnabled":true,"kind":"example"},
+    {"id":"pepperoni-pizza","name":"Pepperoni pizza","url":"models/pepperoni-pizza.glb","arEnabled":true,"kind":"example"},
+    {"id":"grilled-chicken-plate","name":"Grilled chicken plate","url":"models/grilled-chicken-plate.glb","arEnabled":true,"kind":"example"},
+    {"id":"pasta-alfredo","name":"Pasta Alfredo","url":"models/pasta-alfredo.glb","arEnabled":true,"kind":"example"},
+    {"id":"sushi-platter","name":"Sushi platter","url":"models/sushi-platter.glb","arEnabled":true,"kind":"example"},
+    {"id":"chocolate-cake","name":"Chocolate cake","url":"models/chocolate-cake.glb","arEnabled":true,"kind":"example"},
+    {"id":"fresh-salad","name":"Fresh salad","url":"models/fresh-salad.glb","arEnabled":true,"kind":"example"},
+    {"id":"steak-vegetables","name":"Steak with vegetables","url":"models/steak-vegetables.glb","arEnabled":true,"kind":"example"},
+    {"id":"halloumi-salad","name":"Grilled Halloumi Salad","url":"models/halloumi-salad.glb","arEnabled":true,"kind":"menu"},
+    {"id":"chicken-shawarma-wrap","name":"Chicken Shawarma Wrap","url":"models/chicken-shawarma-wrap.glb","arEnabled":true,"kind":"menu"},
+    {"id":"hummus-pita","name":"Hummus & Pita","url":"models/hummus-pita.glb","arEnabled":true,"kind":"menu"},
+    {"id":"crispy-falafel","name":"Crispy Falafel Plate","url":"models/crispy-falafel.glb","arEnabled":true,"kind":"menu"},
+    {"id":"charcoal-sea-bass","name":"Charcoal Sea Bass","url":"models/charcoal-sea-bass.glb","arEnabled":true,"kind":"menu"},
+    {"id":"warm-kunafa","name":"Warm Kunafa","url":"models/warm-kunafa.glb","arEnabled":true,"kind":"menu"},
+    {"id":"bright-fattoush","name":"Bright Fattoush","url":"models/bright-fattoush.glb","arEnabled":true,"kind":"menu"},
+    {"id":"beef-kafta-saj","name":"Beef Kafta Saj","url":"models/beef-kafta-saj.glb","arEnabled":true,"kind":"menu"},
+    {"id":"baba-ghanouj","name":"Baba Ghanouj","url":"models/baba-ghanouj.glb","arEnabled":true,"kind":"menu"},
+    {"id":"garlic-lemon-prawns","name":"Garlic Lemon Prawns","url":"models/garlic-lemon-prawns.glb","arEnabled":true,"kind":"menu"},
+    {"id":"parsley-tabbouleh","name":"Parsley Tabbouleh","url":"models/parsley-tabbouleh.glb","arEnabled":true,"kind":"menu"},
+    {"id":"rosewater-pudding","name":"Rosewater Pudding","url":"models/rosewater-pudding.glb","arEnabled":true,"kind":"menu"}
+  ]
+}

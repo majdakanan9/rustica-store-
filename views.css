@@ -1,0 +1,17 @@
+.views-section{padding:94px 0 108px;background:#e6e8dc}
+.views-heading{margin-bottom:34px}
+.views-carousel{max-width:1000px;margin:auto}
+.views-frame{position:relative;height:clamp(300px,50vw,520px);overflow:hidden;border-radius:20px;background:#c9c9b8;color:#fff}
+.views-photo{position:absolute;inset:0;background-image:url('public/images/store-views-grid.png');background-size:300% 200%;background-position:0% 0%;transition:background-position .55s ease,transform .55s ease}
+.views-frame:hover .views-photo{transform:scale(1.025)}
+.views-frame::after{content:'';position:absolute;inset:35% 0 0;background:linear-gradient(0deg,rgba(20,29,22,.74),transparent);pointer-events:none}
+.views-caption{position:absolute;z-index:2;left:30px;bottom:28px}
+.views-caption span{font-size:9px;letter-spacing:.15em}
+.views-caption h3{font:500 29px var(--serif);margin:9px 0 0}
+.views-controls{position:absolute;right:26px;bottom:26px;z-index:3;display:flex;gap:8px}
+.views-controls button{width:42px;height:42px;border:1px solid rgba(255,255,255,.65);border-radius:50%;background:rgba(255,255,255,.12);color:white;font-size:17px;cursor:pointer;transition:.2s;backdrop-filter:blur(5px)}
+.views-controls button:hover{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.views-progress{display:flex;gap:7px;justify-content:center;margin-top:17px}
+.views-progress button{height:3px;width:31px;padding:0;border:0;border-radius:5px;background:#c9ccbf;cursor:pointer;transition:background .2s,width .2s}
+.views-progress button[aria-current=true]{background:var(--green);width:48px}
+@media(max-width:650px){.views-section{padding:73px 0 78px}.views-frame{height:370px;border-radius:15px}.views-caption{left:19px;bottom:20px}.views-caption h3{font-size:25px}.views-controls{right:17px;bottom:17px}.views-controls button{width:37px;height:37px}.views-progress button{width:20px}.views-progress button[aria-current=true]{width:35px}}
